@@ -1,0 +1,389 @@
+{
+    "data/atmosphere-sci-book.pdf": {
+        "subject": "Atmospheric Science",
+        "source": "Global Navigation Satellite System (GNSS)",
+        "context": "The book introduces readers to the physical principles governing the atmosphere, serving as both a textbook and a reference manual. It systematically covers key areas such as thermodynamics, radiative transfer, atmospheric chemistry, and large-scale circulation dynamics, grounding them in mathematical and physical reasoning relevant to real-world meteorological phenomena",
+        "timestamp": "2025-10-24T18:23:05.212310",
+        "url": "https://www.gnss-x.ac.cn/docs/Atmospheric%20Science%20An%20Introductory%20Survey%20(John%20M.%20Wallace,%20Peter%20V.%20Hobbs)%20(z-lib.org).pdf",
+        "difficulty:": "adv",
+        "filetype": "pdf"
+    },
+    "data/basic-chapter.pdf": {
+        "subject": "Weather and Climate",
+        "source": "National Institute of Open Schooling",
+        "context": "This chapter discusses the elements of weather (temperature, pressure, wind, humidity, precipitation), their interaction, and their effects on human life and the environment. It distinguishes between weather, season, and climate, explaining their definitions, characteristics, and differences.",
+        "timestamp": "2025-10-24T18:30:02.678910",
+        "url": "https://www.nios.ac.in/media/documents/316courseE/ch13.pdf",
+        "difficulty:": "K11-12",
+        "filetype": "pdf"
+    },
+    "data/primaryschool_How-the-weather-works.pdf": {
+        "subject": "How the Weather Works",
+        "source": "World Wide Fund for Nature",
+        "context": "This book serves as a hands-on introduction to weather, climate, and climate change. It is presented as a pop-up, interactive guide that combines engaging visuals, flaps, and experiments to help children understand how weather systems function — from rain formation and wind generation to extreme weather events like hurricanes and tornadoes. The resource also explores the difference between weather and climate, the causes of climate change, and how human actions influence Earth's environment",
+        "timestamp": "2025-10-25T22:23:40.237234",
+        "url": "https://www.wwf.org.uk/sites/default/files/2017-02/How%20the%20weather%20works.pdf",
+        "difficulty:": "K1-5",
+        "filetype": "pdf"
+    },
+    "data/primaryschool_weather_and_climate.pdf": {
+        "subject": "Weather and Climate",
+        "source": "Georgia 4-H’ers",
+        "context": "This book serves as a hands-on introduction to weather, climate, and climate change. It is presented as a pop-up, interactive guide that combines engaging visuals, flaps, and experiments to help children understand how weather systems function — from rain formation and wind generation to extreme weather events like hurricanes and tornadoes. The resource also explores the difference between weather and climate, the causes of climate change, and how human actions influence Earth's environment",
+        "timestamp": "2025-11-15T22:23:40.237234",
+        "url": "https://georgia4h.org/wp-content/uploads/4-HFriendsWeatherandClimate19.20.pdf",
+        "difficulty:": "K1-5",
+        "filetype": "pdf"
+    },
+    "data/OpenWABook/science_as_a_way_of_knowing.txt": {
+        "subject": "Science as a Way of Knowing",
+        "source": "Open WA Weather and Climate Book",
+        "context": "The Nature of Science Inductive and Deductive Logic Understanding Science Goals of Science Facts, Hypotheses, and Experiments Scientific Method Uncertainty A Need for Skepticism Science Denial and Evaluating Sources Science Denial Evaluatin...",
+        "timestamp": "2025-10-25T22:23:28.237612",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/1-1/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/geography_as_a_science.txt": {
+        "subject": "Geography as a Science",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Geography as a Science Themes of Geography Physical Geography Human Geography World Regional Geography Careers in Geography and GIS License Share This Book 1. Introduction to Geographic Science Geographyis the spatial study of the Earth\u2019s ph...",
+        "timestamp": "2025-10-25T22:23:29.673472",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/1-2/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/geographic_literacy.txt": {
+        "subject": "Geographic Literacy",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Geographic Literacy Spatial Thinking Mental Maps Asking Geographic Questions Geographic Inquiry Geographic Concepts Scale Location Direction Distance Space Navigation Understanding Maps Geographic Information Science (GIScience) Referen...",
+        "timestamp": "2025-10-25T22:23:31.900596",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/1-3/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/mapping_technology.txt": {
+        "subject": "Mapping Technology",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Mapping Technology Geographic Grid Systems Latitude and Parallels Longitude and Meridians Great and Small Circles Climate and Latitude Time Zones Coordinate Systems Map Projections Geospatial Technology Global Positioning Systems Remote Se...",
+        "timestamp": "2025-10-25T22:23:33.503948",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/1-4/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/understanding_natural_disasters.txt": {
+        "subject": "Understanding Natural Disasters",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Science of Natural Disasters Determining Risk Hazards, Disasters, and Catastrophes Primary and Secondary Effects Internal and External Forces Human Population Population Demographics Stage 1: Low Growth Rate Stage 2: High Growth Rate Stage 3...",
+        "timestamp": "2025-10-25T22:23:35.150531",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/1-5/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/attributions_and_references.txt": {
+        "subject": "Attributions and References",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Creative Commons Attributions References License Share This Book 4. Global Climates and Past Climate Change \u200bAn Introduction to Geologyby Chris Johnson, Matthew D. Affolter, Paul Inkenbrandt, Cam Mosher is licensed underCC BY-NC-SA 4.0 Natural ...",
+        "timestamp": "2025-10-25T22:24:10.238749",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-8/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/composition_and_structure_of_the_atmosphere.txt": {
+        "subject": "Composition and Structure of the Atmosphere",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Composition of the Atmosphere Vertical Structure of the Atmosphere Exosphere Thermosphere Mesosphere Stratosphere Troposphere License Share This Book 2. Atmosphere and Weather (source: NOAA Jetstream) The atmosphere is a layer of gas and s...",
+        "timestamp": "2025-10-25T22:23:39.240816",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/2-1/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/warming_the_atmosphere.txt": {
+        "subject": "Warming the Atmosphere",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Warming the Atmosphere Solar Energy Incoming Solar Radiation Global Transfer of Heat Conduction Convection Radiation Latent Heat License Share This Book 2. Atmosphere and Weather The sun is the driving force of our weather and climate. Its...",
+        "timestamp": "2025-10-25T22:23:41.105667",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/2-2/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/controls_of_global_temperature.txt": {
+        "subject": "Controls of Global Temperature",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Controls of Global Temperature Latitude Land-Water Heating Elevation License Share This Book 2. Atmosphere and Weather The termtemperaturecontrolis used to describe something that, when it increases or decreases, is associated with an increase...",
+        "timestamp": "2025-10-25T22:23:42.657617",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/2-3/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/moisture_humidity_and_precipitation.txt": {
+        "subject": "Moisture, Humidity, and Precipitation",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Moisture and Humidity Types of Precipitation License Share This Book 2. Atmosphere and Weather For liquid water to evaporate, water molecules must absorb enough energy to break bonds between each other. To do this, the liquid water must absorb e...",
+        "timestamp": "2025-10-25T22:23:44.598514",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/2-4/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/atmospheric_pressure_and_wind.txt": {
+        "subject": "Atmospheric Pressure and Wind",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Atmospheric Pressure and Wind Atmospheric Lifting Mechanisms Coriolis Effect License Share This Book 2. Atmosphere and Weather Source: NOAA Jetstream, https://www.noaa.gov/jetstream/atmosphere/air-pressure The atoms and molecules that make up ...",
+        "timestamp": "2025-10-25T22:23:46.582195",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/2-5/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/oceans_and_global_oceanic_circulation.txt": {
+        "subject": "Oceans and Global Oceanic Circulation",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Oceans and Global Oceanic Circulation Introduction to the Oceans Layers of the Ocean Ocean Circulations License Share This Book 2. Atmosphere and Weather Source: NOAA JetStream, https://www.noaa.gov/jetstream/ocean The world\u2019s major oceans.Do...",
+        "timestamp": "2025-10-25T22:23:48.132181",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/2-6-oceans-and-global-oceanic-circulatio/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/air_masses_and_weather_fronts.txt": {
+        "subject": "Air Masses and Weather Fronts",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Air Masses Weather Fronts License Share This Book 3. Weather Systems and Severe Weather Anair massis a large body of air covering a relatively wide area and exhibiting horizontally uniform properties of moisture and temperature. An air mass orig...",
+        "timestamp": "2025-10-25T22:23:51.954059",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/3-1/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/midlatitude_cyclones.txt": {
+        "subject": "Midlatitude Cyclones",
+        "source": "Open WA Weather and Climate Book",
+        "context": "License Share This Book 3. Weather Systems and Severe Weather Thepolar front theory, also known as theNorwegian model, states that cyclones have a reasonably predictable, several-stage life cycle. We will focus on the northern hemisphere for this ...",
+        "timestamp": "2025-10-25T22:23:53.443497",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/3-2/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/thunderstorms.txt": {
+        "subject": "Thunderstorms",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Thunderstorm Basics Thunderstorm Genesis Types of Thunderstorms Air Mass Thunderstorms Severe Thunderstorms License Share This Book 3. Weather Systems and Severe Weather Athunderstormis defined as a storm that has lightning and thunder. World...",
+        "timestamp": "2025-10-25T22:23:54.968766",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/3-3/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/weather_hazards.txt": {
+        "subject": "Weather Hazards",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Tornadoes Tornado Formation Tornado Destruction Tornado Forecasting Lightning Hail Flash Floods Microbursts Ice Storms License Share This Book 3. Weather Systems and Severe Weather One of the most violent and destructive forces of weather...",
+        "timestamp": "2025-10-25T22:23:56.570110",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/3-4/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/hurricanes.txt": {
+        "subject": "Hurricanes",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Anatomy of a Hurricane Development of a Hurricane Hurricane Classification and Naming Hazards Storm Surge Wind Damage and Inland Flooding Hurricane Forecasting License Share This Book 3. Weather Systems and Severe Weather Tropical cyclonesa...",
+        "timestamp": "2025-10-25T22:23:58.042426",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/3-5/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/climate_systems.txt": {
+        "subject": "Climate Systems",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Climate vs. Weather The Climate System License Share This Book 4. Global Climates and Past Climate Change Source: NOAA JetStream, noaa.gov/jetstream Climate and weather both describe phenomena in the Earth\u2019s atmosphere, but the basic differen...",
+        "timestamp": "2025-10-25T22:24:00.426220",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-1/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/controls_of_climate.txt": {
+        "subject": "Controls of Climate",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Latitude Solar Energy Budget Global Atmospheric Circulation Intertropical Convergence Zone Hadley Cell Boundaries Prevailing Winds Location of Continents Elevation and Mountain Ranges Ocean Circulation Patterns Composition of the Atmosphere ...",
+        "timestamp": "2025-10-25T22:24:02.084690",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-2/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/kppen_classification_system.txt": {
+        "subject": "K\u00f6ppen Classification System",
+        "source": "Open WA Weather and Climate Book",
+        "context": "K\u00f6ppen Classification System Tropical Climates (Group A) Tropical Wet (Af) Tropical Monsoon (Am) Tropical Savanna (Aw) Dry Climates (Group B) Arid Desert (Bw) Semi-Arid or Steppe (Bs) Temperate Climates (Group C) Mediterranean (Cs) Humid Su...",
+        "timestamp": "2025-10-25T22:24:03.627881",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-3/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/climate_change_in_earths_history.txt": {
+        "subject": "Climate Change in Earth's History",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Climate Change in Earth\u2019s History License Share This Book 4. Global Climates and Past Climate Change For the past two centuries, the climate has been relatively stable. People placed their farms and cities in locations that were in a favorable cl...",
+        "timestamp": "2025-10-25T22:24:05.154016",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-4/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/el_nino_and_la_nina.txt": {
+        "subject": "El Nino and La Nina",
+        "source": "Open WA Weather and Climate Book",
+        "context": "El Ni\u00f1o/Southern Oscillation (ENSO) License Share This Book 4. Global Climates and Past Climate Change One of the most prominent aspects of our weather and climate is its variability. This variability ranges from small-scale phenomena such as win...",
+        "timestamp": "2025-10-25T22:24:07.002452",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-5/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/OpenWABook/natural_causes_of_long_term_climate_change.txt": {
+        "subject": "Natural Causes of Long-Term Climate Change",
+        "source": "Open WA Weather and Climate Book",
+        "context": "Natural Causes of Long-Term Climate Change Plate Tectonics Milankovitch Cycles Sun Variation Changes in Atmospheric Greenhouse Gas Levels License Share This Book 4. Global Climates and Past Climate Change To have an intelligent and fact-drive...",
+        "timestamp": "2025-10-25T22:24:08.663524",
+        "url": "https://openwa.pressbooks.pub/weatherandclimate/chapter/4-6/",
+        "difficulty": "undergraduate",
+        "filetype": "txt"
+    },
+    "data/KS3-Weather-Climate-Lessons/L1-Introduction-to-Weather.pptx": {
+        "subject": "Introduction to Weather",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Introduction to weather fundamentals for Key Stage 3 students. Covers basic weather concepts, elements, and processes.",
+        "timestamp": "2025-10-25T22:30:00.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l1/",
+        "difficulty": "K6-8",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L2-Extreme-Weather-in-the-UK.pptx": {
+        "subject": "Extreme Weather in the UK",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Study of extreme weather events in the United Kingdom, including causes, impacts, and case studies of severe weather phenomena.",
+        "timestamp": "2025-10-25T22:30:01.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l2/",
+        "difficulty": "K6-8",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L3-Storm-Desmond.pptx": {
+        "subject": "Storm Desmond Case Study",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Detailed case study of Storm Desmond, examining the causes, impacts, and responses to this extreme weather event in the UK.",
+        "timestamp": "2025-10-25T22:30:02.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l3/",
+        "difficulty": "K6-8",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L4-Introduction-to-Climate.pptx": {
+        "subject": "Introduction to Climate",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Introduction to climate concepts for Key Stage 3 students, covering the difference between weather and climate, climate zones, and basic climate patterns.",
+        "timestamp": "2025-10-25T22:30:03.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l4/",
+        "difficulty": "K6-8",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L5-Factors-Influencing-Climate.pptx": {
+        "subject": "Factors Influencing Climate",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Exploration of the various factors that influence climate, including latitude, altitude, distance from sea, ocean currents, and prevailing winds.",
+        "timestamp": "2025-10-25T22:30:04.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l5/",
+        "difficulty": "K6-8",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L6-Climate-Change.pptx": {
+        "subject": "Climate Change",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Introduction to climate change for Key Stage 3 students, covering causes, evidence, and the greenhouse effect.",
+        "timestamp": "2025-10-25T22:30:05.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l6/",
+        "difficulty": "K9-10",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L7-impacts-of-Climate-change.pptx": {
+        "subject": "Impacts of Climate Change",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Study of the environmental, social, and economic impacts of climate change, including effects on ecosystems, weather patterns, and human societies.",
+        "timestamp": "2025-10-25T22:30:06.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l7/",
+        "difficulty": "K9-10",
+        "filetype": "pptx"
+    },
+    "data/KS3-Weather-Climate-Lessons/L8-Managing-Climate-Change.pptx": {
+        "subject": "Managing Climate Change",
+        "source": "KS3 Weather and Climate Lessons",
+        "context": "Strategies for managing and responding to climate change, including mitigation and adaptation measures, sustainable practices, and global cooperation.",
+        "timestamp": "2025-10-25T22:30:07.000000",
+        "url": "https://thefloodhub.co.uk/ks3-climate-l8/",
+        "difficulty": "K9-10",
+        "filetype": "pptx"
+    },
+    "data/NCERT_Class6_Ch8.pdf": {
+        "subject": "INDIA : CLIMATE, VEGETATION AND WILDLIFE",
+        "source": "NCERT Class 6 Geography Textbook",
+        "context": "An NCERT Class 6 Geography chapter covering India's climate, seasons, natural vegetation, wildlife, and the importance of forests and conservation.Retry",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://cdn1.byjus.com/wp-content/uploads/2019/11/NCERT-Book-for-Class-6-Geography-Chapter-8.pdf",
+        "difficulty": "K6-8",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class7_Ch7.pdf": {
+        "subject": "Weather, Climate and Adaptations of Animals to Climate",
+        "source": "NCERT Class 7 Science Textbook",
+        "context": "Chapter 7 from NCERT Class 7 Science textbook covering weather elements, climate patterns, and how animals adapt to different climatic conditions. Introduces basic concepts of weather and climate for middle school students with Indian curriculum context.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.drishtiias.com/images/pdf/Copy%20of%20science%20class%207.pdf",
+        "difficulty": "K6-8",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class9_Ch4.pdf": {
+        "subject": "Climate",
+        "source": "NCERT Class 9 Geography Textbook",
+        "context": "Chapter 4 from NCERT Class 9 Contemporary India - I Geography textbook. Covers climate controls, factors affecting India's climate, monsoon system, and seasons. Suitable for secondary school students with focus on Indian geography and climate patterns.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.ncert.nic.in/textbook.php?iess1=4-6",
+        "difficulty": "K9-10",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class11_Ch7.pdf": {
+        "subject": "Composition and Structure of Atmosphere",
+        "source": "NCERT Class 11 Geography Textbook",
+        "context": "Chapter 7 from NCERT Class 11 Fundamentals of Physical Geography textbook. Detailed study of atmospheric composition, structure, layers of atmosphere, and their characteristics. Advanced content for senior secondary students.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.ncert.nic.in/textbook.php?kegy2=7-14",
+        "difficulty": "K11-12",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class11_Ch8.pdf": {
+        "subject": "Solar Radiation, Heat Balance and Temperature",
+        "source": "NCERT Class 11 Geography Textbook",
+        "context": "Chapter 8 from NCERT Class 11 Fundamentals of Physical Geography textbook. Covers solar radiation, insolation, heat budget of the Earth, temperature distribution, and factors controlling temperature. Advanced physical geography content.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.ncert.nic.in/textbook.php?kegy2=8-14",
+        "difficulty": "K11-12",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class11_Ch9.pdf": {
+        "subject": "Atmospheric Circulation and Weather Systems",
+        "source": "NCERT Class 11 Geography Textbook",
+        "context": "Chapter 9 from NCERT Class 11 Fundamentals of Physical Geography textbook. Explains atmospheric pressure, winds, air masses, fronts, cyclones, anticyclones, and weather systems. Comprehensive coverage of atmospheric dynamics.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.ncert.nic.in/textbook.php?kegy2=9-14",
+        "difficulty": "K11-12",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class11_Ch10.pdf": {
+        "subject": "Water in the Atmosphere",
+        "source": "NCERT Class 11 Geography Textbook",
+        "context": "Chapter 10 from NCERT Class 11 Fundamentals of Physical Geography textbook. Covers evaporation, condensation, humidity, clouds, fog, precipitation, and the water cycle in the atmosphere. Detailed study of atmospheric moisture and precipitation processes.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.ncert.nic.in/textbook.php?kegy2=10-14",
+        "difficulty": "K11-12",
+        "filetype": "pdf"
+    },
+    "data/NCERT_Class11_Ch11.pdf": {
+        "subject": "World Climate and Climate Change",
+        "source": "NCERT Class 11 Geography Textbook",
+        "context": "Chapter 11 from NCERT Class 11 Fundamentals of Physical Geography textbook. Discusses climate classification systems, major climate types, factors affecting climate, and climate change including global warming and its impacts. Comprehensive climate study material.",
+        "timestamp": "2025-11-16T00:00:00.000000",
+        "url": "https://www.ncert.nic.in/textbook.php?kegy2=11-14",
+        "difficulty": "K11-12",
+        "filetype": "pdf"
+    }
+}

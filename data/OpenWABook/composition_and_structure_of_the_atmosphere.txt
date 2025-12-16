@@ -1,0 +1,79 @@
+Composition of the Atmosphere
+
+Vertical Structure of the Atmosphere
+
+Exosphere
+
+Thermosphere
+
+Mesosphere
+
+Stratosphere
+
+Troposphere
+
+License
+
+Share This Book
+
+2. Atmosphere and Weather
+
+(source: NOAA Jetstream)
+
+The atmosphere is a layer of gas and suspended solids extending from the Earth’s surface up many thousands of miles, becoming increasingly thinner with distance but always held by the Earth’s gravitational pull. The atmosphere surrounds the Earth and holds the air we breathe; it protects us from outer space; and holds moisture (clouds), gases, and tiny particles. In short, the atmosphere is the protective bubble in which we live.
+
+This protective bubble consists of several gases (listed in the table below), with the top four making up 99.998% of all gases. Of the dry composition of the atmosphere,nitrogenby far is the most common. Nitrogen dilutes oxygen and prevents rapid burning at the Earth’s surface. Living things need it to make proteins.
+
+Oxygenis used by all living things and is essential for respiration. It is also necessary for combustion (burning).Argonis used in light bulbs, in double-pane windows, and to preserve museum objects such as the original Declaration of Independence and Constitution. Plants usecarbon dioxideto make oxygen. Carbon dioxide also acts as a blanket that prevents the escape of heat into outer space.
+
+These percentages of atmospheric gases are for a completely dry atmosphere. The atmosphere is rarely, if ever, dry.Water vapor(water in a gas state) is nearly always present, up to about 4% of the total volume.
+
+In the Earth’s desert regions (30°N/S), when dry winds are blowing, the water vapor contribution to the composition of the atmosphere will be near zero. Water vapor contribution climbs to near 3% on extremely hot/humid days. The upper limit, approaching 4%, is found in tropical climates.
+
+The envelope of gas surrounding the Earth changes from the ground up. Five distinct layers have been identified using
+
+Each of the layers are bounded by “pauses” where the greatest changes in thermal characteristics, chemical composition, movement, and density occur.
+
+This is the outermost layer of the atmosphere. It extends from about 375 miles (600 km) to 6,200 miles (10,000km) above the earth. In this layer, atoms and molecules escape into space and satellites orbit the earth. At the bottom of the exosphere is a transition layer called the thermopause.
+
+Between about 53 miles (85 km) and 375 miles (600 km) lies the thermosphere, known as the upper atmosphere. While still extremely thin, the gases of the thermosphere become increasingly denser as one descends toward the Earth.
+
+As such, incoming high energy ultraviolet and x-ray radiation from the sun begins to be absorbed by the molecules in this layer and causes a large temperature increase.
+
+Because of this absorption, the temperature increases with height. From as low as -184°F(-120°C) at the bottom of this layer, temperatures can reach as high as 3,600°F (2,000°C) near the top.
+
+However, despite the high temperature, this layer of the atmosphere would still feel very cold to our skin. The high temperature indicates the amount of the energy absorbed by the molecules, but with so few molecules in this layer, the total number would not be enough to heat our skin.
+
+Take it to the MAX!The Ionosphere: The Outer Edges of the Atmosphere
+
+The bottom of the thermosphere is the mesopause – the transition into the mesosphere.
+
+This layer extends from around 31 miles (50 km) above the Earth’s surface to 53 miles (85 km). The gases that comprise this layer continue to become denser as one descends. As such, temperatures increase as one descends, rising to about 5°F (-15°C) near the bottom of this layer.
+
+The gases in the mesosphere are now thick enough to slow down meteors hurtling into the atmosphere, where they burn up, leaving fiery trails in the night sky. Both the stratosphere (next layer down) and the mesosphere are considered the middle atmosphere. The transition boundary which separates the mesosphere from the stratosphere is called the stratopause.
+
+The stratosphere extends from from 4 -12 miles (6-20 km) above the Earth’s surface to around 31 miles (50 km). This layer holds 19 percent of the atmosphere’s gases but very little water vapor.
+
+In this region, the temperature increases with height. Heat is produced in the process of the formation of Ozone, and this heat is responsible for temperature increases, from an average -60°F (-51°C) at tropopause to a maximum of about 5°F (-15°C) at the top of the stratosphere.
+
+This increase in temperature with height means warmer air is located above cooler air. This prevents convection as there is no upward vertical movement of the gases. As such, the location of the bottom of this layer is readily seen by the anvil-shaped tops of cumulonimbus clouds
+
+The transition layer at the bottom of the stratosphere is called the tropopause.
+
+Known as the lower atmosphere, almost all weather occurs in this region. The troposphere begins at the Earth’s surface, but the height of the troposphere varies. It is 11-12 miles (18-20 km) high at the equator, 5½ miles (9 km) at 50°N and 50°S, and just under four miles (6 km) high at the poles.
+
+As the density of the gases in this layer decrease with height, the air becomes thinner. Therefore, the temperature in the troposphere also decreases with height. As one climbs higher, the temperature drops from an average around 62°F (17°C) to -60°F (-51°C) at the tropopause.
+
+
+
+
+
+Just for fun: Why is the sky blue?
+
+
+
+Previous/next navigation
+
+
+
+Geography of Weather, Climate, and Climate ChangeCopyright © 2020 byR. Adam Dastrup, MA, GISP and Tim Scharks, PhDis licensed under aCreative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, except where otherwise noted.

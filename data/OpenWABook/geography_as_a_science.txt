@@ -1,0 +1,63 @@
+Geography as a Science
+
+Themes of Geography
+
+Physical Geography
+
+Human Geography
+
+World Regional Geography
+
+Careers in Geography and GIS
+
+License
+
+Share This Book
+
+1. Introduction to Geographic Science
+
+Geographyis the spatial study of the Earth’s physical and cultural environments. Geographers study the Earth’s physical characteristics, inhabitants and cultures, phenomena such as climate, and the Earth’s place within the universe. Geography also examines the spatial relationships between all physical and cultural phenomena. Furthermore, geographers also look at how the Earth, its climate, and its landscapes are changing due to cultural intervention. Geography is a much broader field than many people realize. Most people think of area studies as the whole of geography. Geography studies the Earth, including how human activity has changed it. Geography involves studies much broader than merely understanding the shape of the Earth’s landforms. Physical geography affects all the planet’s physical systems. Human geography incorporates studies of human culture, spatial relationships, interactions between humans and the environment, and many other research areas involving geography’s different subspecialties. Students interested in a career in geography would be well served to learn geospatial techniques and gain skills and experience in GIS and remote sensing, as they are the areas within geography where employment opportunities have grown the most over the past few decades.
+
+
+
+Geography helps us make sense of the world through four historical traditions.Spatial analysisincludes many concepts tied to geospatial technology: the study and analysis between the interactions and distribution patterns of the physical and human environments using spatial technology such as geographic information systems, satellite imagery, aerial photography and drones, global positioning systems, and more.Earth scienceincludes the study of landforms, climates, and the distribution of plants and animals.Regional studiesfocus on a particular region to understand the dynamics of a specific interaction between human activity and the environment. Researchers studyinghuman-environment interactionexamine the impact of humans on their landscape and find out how diverse cultures have used and changed their environments. Geography provides the tools to integrate knowledge from many disciplines into a usable form by giving a sense of place to natural or human events. Geography often explains why or how something occurs in a specific location. World geography utilizes the spatial approach to help understand the components of our global community.
+
+The discipline of geography can be broken down into three fundamental areas of focus: physical geography, human geography, and world regional geography. These essential areas are similar in that they use a spatial perspective, including studying place and comparing one place with another.
+
+Physical geographyis the spatial study of natural phenomena that comprise the environment, such as rivers, mountains, landforms, weather, climate, soils, plants, and other physical aspects of the Earth’s surface. Physical geography focuses on geography as a form of earth science. It tends to emphasize the main physical parts of the planet – the lithosphere (surface layer), the atmosphere (air), the hydrosphere (water), and the biosphere (living organisms)—and the relationships between these parts.
+
+Some researchers are environmental geographers in an emerging field that studies the natural environment’s spatial aspects and cultural perceptions.Environmental geographyrequires an understanding of both physical and human geography, as well as an understanding of how humans conceptualize their environment and the physical landscape.
+
+Thephysical landscapeis the term used to describe the natural terrain at any one place on the planet. The natural forces of erosion, weather, tectonic plate action, and water have formed the Earth’s physical features. Many states and national parks in the United States attempt to preserve unique physical landscapes for the public, such as Yellowstone, Yosemite, and the Grand Canyon.
+
+Human geographystudies human activity and its relationship to the Earth’s surface. Human geographers examine the spatial distribution of human populations, religions, languages, ethnicities, political systems, economics, urban dynamics, and other components of human activity. They study patterns of interaction between human cultures and various environments and focus on the causes and consequences of human settlement and distribution over the landscape. While the economic and cultural aspects of humanity are the primary focus of human geography, these aspects cannot be understood without describing the landscape on which economic and cultural activities occur.
+
+Thecultural landscapeis the term used to describe parts of the Earth’s surface that humans have altered or created. For example, the urban cultural landscape of a city may include buildings, streets, signs, parking lots, or vehicles. In contrast, the rural cultural landscape may consist of fields, orchards, fences, barns, or farmsteads. Cultural forces unique to a given place – such as religion, language, ethnicity, customs, or heritage – influence the cultural landscape of that place at a given time. The cultural landscape’s colors, sizes, and shapes usually symbolize some significance regarding societal norms. Spatial dynamics assist in identifying and evaluating cultural differences between places.
+
+World regional geographystudies various world regions as they compare with the rest of the world. Factors for comparison include both the physical and the cultural landscape. The main questions are, “Who lives there? What are their lives like? What do they do for a living?” Physical factors of significance can include location, climate type, and terrain. Human factors include cultural traditions, ethnicity, language, religion, economics, and politics.
+
+World regional geography focuses on regions of various sizes across the Earth’s landscape and aspires to understand the unique character of regions in terms of their natural and cultural attributes. Spatial studies can play an essential role in regional geography. The scientific approach can focus on the distribution of cultural and natural phenomena within regions as delimited by various natural and cultural factors. The focus is on the spatial relationships within any field of study, such as regional economics, resource management, regional planning, and landscape ecology.
+
+The regions studied in world regional geography can be combined into more substantial portions called realms.Realmsare large areas of the planet, usually with multiple regions with the exact general geographic location. Regions are cohesive areas within each realm.
+
+Geography is not a discipline of endlessly memorizing capitals, countries, rivers, mountain ranges, and more. The discipline scientifically analyzes our physical and cultural environments’ spatial and temporal distribution, connections, and patterns.
+
+The following information on careers in geography is from theAssociation of American Geographers (AAG)website, a resource for those interested in pursuing employment in geography.Esrialso provides a wealth of information regarding industries using geospatial technologies.
+
+Many occupations require knowledge of and skills in geography. Geographers work in many areas, such as environmental management, education, disaster response, city and county planning, community development, and more. Geography is an interdisciplinary field that offers diverse career opportunities.
+
+Many geographers pursue rewarding careers in business; local, state, or federal government agencies, nonprofit organizations; and schools. Geographers with graduate (master’s and doctorate) degrees may become educators in higher education (community colleges and universities).
+
+
+
+Because of modern location technology such as GPS, web-based mapping technology, satellite imagery, and now small unmanned aerial systems – also known as drones – careers in geospatial technology are exploding. TheU.S. Department of Labor, in partnership with theNational Geospatial Technology Center for Excellence, has created theGeospatial Technology Competency Model (GTCM)to have the industry help determine what knowledge and skillsets are needed to be successful in this career path. The global leader in GIS,Environmental Systems Research Institute (ESRI), has created an excellent resource for geospatial technology industries.
+
+
+
+
+
+Previous/next navigation
+
+
+
+Geography of Weather, Climate, and Climate ChangeCopyright © 2020 byR. Adam Dastrup, MA, GISP and Tim Scharks, PhDis licensed under aCreative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, except where otherwise noted.

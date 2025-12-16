@@ -1,0 +1,49 @@
+# Data Collection
+requests 
+beautifulsoup4 
+tqdm
+
+# Document Processing
+PyMuPDF>=1.23.0
+python-docx>=1.1.0
+python-pptx>=0.6.23
+fpdf>=1.7.2
+
+# Text Processing and Chunking
+langchain>=0.1.0
+langchain-text-splitters>=0.0.1
+langchain-experimental>=0.0.47
+tiktoken>=0.5.2
+
+# Embeddings and Vector Store
+sentence-transformers>=2.3.0
+faiss-cpu>=1.7.4
+chromadb>=0.4.22
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+
+# LLM Integration (Step F) - Optional dependencies
+# For local models (Ollama)
+requests>=2.31.0
+
+# For OpenAI models (optional)
+# openai>=1.0.0
+
+# For Anthropic models (optional)  
+# anthropic>=0.8.0 
+
+# For Google Gemini models
+google-genai
+
+# API Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# Retrieval Enhancements
+rank-bm25>=0.2.2
+
+# Guardrails / HF Pipelines
+transformers>=4.38.0
